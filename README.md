@@ -43,15 +43,6 @@ Ett komplett, produktionslikt hemlabb byggt på **k3s** och hanterat deklarativt
 
 ---
 
-### 📊 Min GitHub-statistik
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=TeeHit101&show_icons=true&theme=tokyonight&count_private=true" alt="TeeHit101s GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TeeHit101&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
 ### 📫 Kontakta mig
 * LinkedIn: https://www.linkedin.com/in/patiwatpophukdee/
 * E-post: patiwat.pophukdee@hotmail.com
