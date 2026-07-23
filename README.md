@@ -26,7 +26,7 @@ Jag brinner för automatisering, infrastruktur som kod (IaC), GitOps och att byg
   <!-- Loki -->
   <img src="https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafanaloki&logoColor=white" alt="Loki" />
   <!-- Longhorn -->
-  <img src="https://img.shields.io/badge/Longhorn-FFA500?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Longhorn" />
+  <img src="https://img.shields.io/badge/Ceph-E32322?style=for-the-badge&logo=ceph&logoColor=white" alt="Ceph"/>
 </p>
 
 ---
