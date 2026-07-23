@@ -25,7 +25,7 @@ Jag brinner för automatisering, infrastruktur som kod (IaC), GitOps och att byg
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
   <!-- Loki -->
   <img src="https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafanaloki&logoColor=white" alt="Loki" />
-  <!-- Longhorn -->
+  <!-- Ceph -->
   <img src="https://img.shields.io/badge/Ceph-E32322?style=for-the-badge&logo=ceph&logoColor=white" alt="Ceph"/>
 </p>
 
@@ -36,7 +36,7 @@ Jag brinner för automatisering, infrastruktur som kod (IaC), GitOps och att byg
 #### 🖥️ [k8s-infrastructure](https://github.com/TeeHit101/k8s-infrastructure)
 Ett komplett, produktionslikt hemlabb byggt på **k3s** och hanterat deklarativt med **Flux Operator** (GitOps).
 * **IaC & GitOps**: Flux Operator, Kustomize.
-* **Storage & Network**: Longhorn CSI (distribuerad blocklagring), MetalLB L2 LoadBalancer, Nginx Ingress.
+* **Storage & Network**: Ceph CSI (distribuerad blocklagring), MetalLB L2 LoadBalancer, Nginx Ingress.
 * **Säkerhet**: Kyverno-säkerhetspolicyer, NetworkPolicies (Namespace-isolering), Cert-Manager (Let's Encrypt).
 * **Observability**: Prometheus & Grafana för metrik, Loki & Promtail för logg-aggregering.
 * **CI/CD**: GitHub Actions som provbygger med Kustomize och skannar efter säkerhetshål med Trivy.
