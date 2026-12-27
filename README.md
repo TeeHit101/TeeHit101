@@ -41,9 +41,5 @@ Ett komplett, produktionslikt hemlabb byggt på **k3s** och hanterat deklarativt
 * **Observability**: Prometheus & Grafana för metrik, Loki & Promtail för logg-aggregering.
 * **CI/CD**: GitHub Actions som provbygger med Kustomize och skannar efter säkerhetshål med Trivy.
 
----
 
-### 📫 Kontakta mig
-* LinkedIn: https://www.linkedin.com/in/patiwatpophukdee/
-* E-post: patiwat.pophukdee@hotmail.com
 
