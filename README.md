@@ -1,9 +1,4 @@
-# Hallå där! Jag heter Patiwat (Tee) 👋
-### DevOps & Platform Engineer  
 
-
-
----
 
 ### 🛠️ Verktyg och Teknologier
 
